@@ -17,4 +17,5 @@ Intervju: 20.12.2021.g
 13. Koje su najznačajnije karakteristike lijekova?
 14. Je li na prvom mjestu dizajn aplikacije ili intuitivnost korištenja?
 15. Koje podatke o uposlenicima apoteke treba da sadrži aplikacija?
-16. Postoji li nešto što biste htjeli dodatno ili posebno naglasiti što aplikacija želite da nudi?
+16. Koje podatke treba da koriste uposlenici/kupci prilikom logiranja u apliakciju?
+17. Postoji li nešto što biste htjeli dodatno ili posebno naglasiti što aplikacija želite da nudi?
